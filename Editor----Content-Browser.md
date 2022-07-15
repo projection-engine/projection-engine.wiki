@@ -1,4 +1,4 @@
-# Overview
+## Overview
 In the content browser view you are able to rename, move, delete, create, open and upload files. 
 
 ![overview](https://github.com/projection-engine/wiki-images/blob/main/content-browser/overview.png?raw=true)
