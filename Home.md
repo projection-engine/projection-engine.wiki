@@ -2,13 +2,8 @@
 
 Here you will find documentation for basic usage of the editor and other things like scripting.
 
-These are some of the things you will find here:
+These are some things you will find here:
 
-- **Home window**
-    - Creating a project
-    - Renaming a project
-    - Deleting a project
-- **Editor**
     - **Content browser**
       - Importing a mesh
       - Importing images
